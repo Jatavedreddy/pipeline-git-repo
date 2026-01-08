@@ -7,6 +7,8 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building application...'
+                // THIS LINE FIXES THE ERROR:
+                sh 'chmod +x build.sh'
                 sh './build.sh'
             }
         }
